@@ -1,0 +1,17 @@
+{
+    "name": "gdscript-lsp",
+    "description": "gdscript language server for code intelligence",
+    "version": "1.0.0",
+    "author": {
+        "name": "Anon"
+    },
+    "category": "development",
+    "lspServers": {
+        "gdscript-lsp": {
+            "command": "godot-lsp-stdio-bridge",
+            "extensionToLanguage": {
+                ".gd": "gdscript"
+            }
+        }
+    }
+}
