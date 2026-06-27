@@ -1,0 +1,15 @@
+{
+    "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+    "name": "gdscript-lsp-marketplace",
+    "description": "A marketplace that exposes the gdscript-lsp as a plugin",
+    "owner": {
+        "name": "Anon"
+    },
+    "plugins": [
+        {
+            "name": "gdscript-lsp",
+            "description": "gdscript language server for code intelligence",
+            "source": "./plugins/gdscript-lsp"
+        }
+    ]
+}
